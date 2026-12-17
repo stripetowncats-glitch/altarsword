@@ -1,0 +1,15 @@
+name: SwordAltar
+version: 1.0.0
+main: com.arcmods.swordaltar.SwordAltarPlugin
+api-version: '1.21'
+author: ArcMods
+description: A command-spawned magical altar for crafting five legendary swords.
+commands:
+  swordaltar:
+    description: Spawn, remove, or reload a Sword Altar.
+    usage: /swordaltar <spawn|remove|reload>
+    aliases: [sa]
+permissions:
+  swordaltar.admin:
+    description: Allows spawning and removing Sword Altars.
+    default: op
